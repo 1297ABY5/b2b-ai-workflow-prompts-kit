@@ -116,6 +116,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com): the paid [The B2B Founder's AI Prompt & Automation Workflow Playbook](https://rusticridge.gumroad.com/l/b2b-ai-workflow-playbook/LAUNCH25), also available on [Payhip](https://payhip.com/b/7sc5z), [Ko-fi](https://ko-fi.com/s/71ebef5a37) and [Fourthwall](https://rustic-ridge-shop.fourthwall.com/products/b2b-ai-workflow-playbook). Use code `LAUNCH25` for 25% off on Gumroad.
+**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=b2b-ai-workflow-prompts-kit): the paid [The B2B Founder's AI Prompt & Automation Workflow Playbook](https://rusticridge.gumroad.com/l/b2b-ai-workflow-playbook/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=b2b-ai-workflow-prompts-kit), also available on [Payhip](https://payhip.com/b/7sc5z?utm_source=github&utm_medium=readme&utm_campaign=b2b-ai-workflow-prompts-kit), [Ko-fi](https://ko-fi.com/s/71ebef5a37?utm_source=github&utm_medium=readme&utm_campaign=b2b-ai-workflow-prompts-kit) and [Fourthwall](https://rustic-ridge-shop.fourthwall.com/products/b2b-ai-workflow-playbook?utm_source=github&utm_medium=readme&utm_campaign=b2b-ai-workflow-prompts-kit). Use code `LAUNCH25` for 25% off on Gumroad.
 
 </sub>
