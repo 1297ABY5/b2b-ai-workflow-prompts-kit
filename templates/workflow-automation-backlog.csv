@@ -1,0 +1,10 @@
+Workflow ID,Department,Process Name,Current Tooling,Manual Hours/Month,Automation Complexity,Expected Hours Saved/Month,Priority Score,Owner,Status
+WF-001 (EXAMPLE),Sales,Lead research before discovery calls,Spreadsheet + manual web search,18,Medium,12,6.0,[Sales lead],Idea
+WF-002 (EXAMPLE),Sales,Personalised follow-up email drafts,Email client,10,Low,7,7.0,[Sales lead],Pilot
+WF-003 (EXAMPLE),Operations,Weekly KPI report assembly,Spreadsheets + slides,12,Medium,9,4.5,[Operations lead],Idea
+WF-004 (EXAMPLE),Customer Success,Summarising support tickets for product team,Helpdesk,8,Low,6,6.0,[Support lead],In use
+WF-005 (EXAMPLE),Finance,Invoice data entry and matching,Accounting software,14,High,10,3.3,[Finance lead],Idea
+WF-006 (EXAMPLE),Marketing,Repurposing webinar transcripts into posts,Docs + design tool,9,Low,6,6.0,[Marketing lead],Pilot
+WF-007 (EXAMPLE),HR,Screening-question summaries for applicants,Applicant tracker,6,Medium,4,2.0,[HR lead],Idea
+WF-008 (EXAMPLE),Operations,Drafting SOPs from recorded walkthroughs,Video calls + docs,7,Medium,5,2.5,[Operations lead],Idea
+WF-009 (EXAMPLE),Leadership,Monthly board / investor update draft,Docs + spreadsheets,5,Low,3,3.0,[Founder],Idea

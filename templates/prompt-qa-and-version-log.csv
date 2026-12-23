@@ -1,0 +1,9 @@
+Prompt ID,Workflow,Version,Model Tested,Test Case Count,Pass Rate %,Failure Mode Notes,Status,Last Reviewed
+P-001 (EXAMPLE),Sales discovery call prep,v1.2,General-purpose LLM A (EXAMPLE),20,85.0,Missed recent company news in 3 cases,Approved,2026-12-10
+P-002 (EXAMPLE),ICP research summary,v1.0,General-purpose LLM A (EXAMPLE),15,80.0,Invented figures when sources were not provided,Needs revision,2026-12-12
+P-003 (EXAMPLE),Cold outreach personalisation,v2.0,General-purpose LLM B (EXAMPLE),25,92.0,Two drafts too long for the channel,Approved,2026-12-15
+P-004 (EXAMPLE),Proposal executive summary,v1.1,General-purpose LLM B (EXAMPLE),12,91.7,One summary added scope not in the brief,Approved,2026-12-16
+P-005 (EXAMPLE),SOP drafting from notes,v1.0,General-purpose LLM A (EXAMPLE),10,80.0,Skipped approval step when notes were incomplete,Needs revision,2026-12-18
+P-006 (EXAMPLE),Customer feedback synthesis,v1.3,General-purpose LLM C (EXAMPLE),18,100.0,None observed,Approved,2026-12-19
+P-007 (EXAMPLE),Meeting action extraction,v1.0,General-purpose LLM C (EXAMPLE),30,90.0,Assigned owners not named in transcript,Pilot,2026-12-20
+P-008 (EXAMPLE),Weekly KPI review narrative,v1.1,General-purpose LLM B (EXAMPLE),16,87.5,Explained variances without evidence,Pilot,2026-12-22
